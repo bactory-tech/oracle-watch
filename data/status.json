@@ -1,558 +1,550 @@
 {
-  "checkedAt": "2026-12-03T11:21:32.000Z",
-  "block": "65532584",
+  "checkedAt": "2026-12-04T07:49:11.000Z",
+  "block": "65900876",
   "sequencer": {
     "up": true,
     "since": 1782491507
   },
   "counts": {
-    "error": 188,
+    "error": 2,
     "invalid": 0,
-    "stale": 0,
+    "stale": 1,
     "late": 0,
     "paused": 0,
-    "ok": 0
+    "ok": 190
   },
   "feeds": [
     {
       "name": "AAVE / USD",
       "address": "0x65B5d02E1Fff839b8B67Fa26F8540e5f11454316",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 89.6469666,
+      "ageSeconds": 1325,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "AAVE / USD",
       "address": "0x3d6774EF702A10b20FCa8Ed40FC022f7E4938e07",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 89.5288,
+      "ageSeconds": 2643,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "AAVE Network Emergency Count (Base)",
       "address": "0xd9c5B59A913d75AC44EB51b7E0F3f5B58816ECAc",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0,
+      "ageSeconds": 59257,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "ADA / USD",
       "address": "0x5299a0e1e79BaebA0EAB96C10727DF35489aAA38",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.13963,
+      "ageSeconds": 2579,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "ADA / USD",
       "address": "0xf4DF589BeAbE63fEF977c73b9150BD2bdA1e346C",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.13940661,
+      "ageSeconds": 736,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "AERO / USD",
       "address": "0x4EC5970fC728C5f65ba413992CD5fF6FD70fcfF0",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.35717747,
+      "ageSeconds": 290,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "AMP / USD",
       "address": "0x1688e4B274a4CC9fD398EbA6Ae4dfb6528A9D2bc",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.00045232,
+      "ageSeconds": 2316,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "APT / USD",
       "address": "0x88a98431C25329AA422B21D147c1518b34dD36F4",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.37182,
+      "ageSeconds": 681,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "APXUSD / USD Exchange Rate",
       "address": "0x2B5f2D558BEb94d2FE5D97f53b564B5e17715c39",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.94679,
+      "ageSeconds": 15,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "ARKB Reserves",
       "address": "0xB366E8Efb9661323ff477CedF70f55F897D6cFeA",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 26509.59836652,
+      "ageSeconds": 34693,
       "heartbeat": 86400,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "ARS / USD",
       "address": "0xaf992a6ad37b4878cF9c31f082B178860e268cE3",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.00057174,
+      "ageSeconds": 38729,
       "heartbeat": 86400,
-      "marketHours": "Forex_ARS",
-      "note": "read failed"
+      "marketHours": "Forex_ARS"
     },
     {
       "name": "ARSx Proof of Reserves",
       "address": "0x4F2fe331C8EB0fb8A84A4d893C87Cf28A36Ab093",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "stale",
+      "value": 1117397.17,
+      "ageSeconds": 1753071,
       "heartbeat": 86400,
       "marketHours": "Crypto",
-      "note": "read failed"
+      "note": "more than two heartbeats without an update"
     },
     {
       "name": "AUD / USD",
       "address": "0x46e51B8cA41d709928EdA9Ae43e42193E6CDf229",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.65769,
+      "ageSeconds": 2065,
       "heartbeat": 86400,
-      "marketHours": "Forex",
-      "note": "read failed"
+      "marketHours": "Forex"
     },
     {
       "name": "AVAX / USD",
       "address": "0xE70f2D34Fd04046aaEC26a198A35dD8F2dF5cd92",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 6.07923322,
+      "ageSeconds": 20,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "AVNT / USD",
       "address": "0x50997b806B574501cC34a2a6d845e4dc1Bd9Aa8c",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.05563374,
+      "ageSeconds": 723,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "AXL / USD",
       "address": "0x676C4C6C31D97A5581D3204C04A8125B350E2F9D",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.02674786,
+      "ageSeconds": 1770,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "BNB / USD",
       "address": "0x4b7836916781CAAfbb7Bd1E5FDd20ED544B453b1",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 506.4172141,
+      "ageSeconds": 2915,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "BRL / USD",
       "address": "0x0b0E64c05083FdF9ED7C5D3d8262c4216eFc9394",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.17665659,
+      "ageSeconds": 1286,
       "heartbeat": 3600,
-      "marketHours": "Forex_BRL",
-      "note": "read failed"
+      "marketHours": "Forex_BRL"
     },
     {
       "name": "BTC / USD",
       "address": "0x32F587986D3fb47601157c19615d568BeD0BCabc",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 50955.12591508,
+      "ageSeconds": 16,
       "heartbeat": 1200,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "BTC / USD",
       "address": "0xC01502b887D09B0f329981764268fC32a94cB453",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 50957.17109304,
+      "ageSeconds": 8,
       "heartbeat": 1200,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "BTC / USD",
       "address": "0x8D9e0911A532e2a3C005667B475E6F9742355f2b",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 50990.599818481634,
+      "ageSeconds": 40,
       "heartbeat": 1200,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "CAD / USD",
       "address": "0xA840145F87572E82519d578b1F36340368a25D5d",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.70018204,
+      "ageSeconds": 2133,
       "heartbeat": 3600,
-      "marketHours": "Forex",
-      "note": "read failed"
+      "marketHours": "Forex"
     },
     {
       "name": "cbBTC / USD",
       "address": "0x07DA0E54543a844a80ABE69c8A12F22B3aA59f9D",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 51090.02636466,
+      "ageSeconds": 307,
       "heartbeat": 1200,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "CBBTC / USD",
       "address": "0x10509b4053385b49145Fab2D6B1c58e96Eac5b79",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 51186.6142646979,
+      "ageSeconds": 686,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "cbBTC Reserves",
       "address": "0x0F8E057D1D7b282EF968D26E9cB432617dF52519",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 109097.46649121,
+      "ageSeconds": 32540,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "CBDOGE / USD",
       "address": "0x95051De9Db5Cac61682f64505006f2991dEaB3c2",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.05551181,
+      "ageSeconds": 40,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "CBETH / ETH",
       "address": "0x806b4Ac04501c29769051e42783cF04dCE41440b",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.143714632622271,
+      "ageSeconds": 61748,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "CBETH / USD",
       "address": "0xd7818272B9e248357d13057AAb0B417aF31E817d",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1770.875883,
+      "ageSeconds": 88,
       "heartbeat": 1200,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "cbETH-ETH Exchange Rate",
       "address": "0x868a501e68F3D1E89CfC0D22F6b22E8dabce5F04",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.1454694993970609,
+      "ageSeconds": 61571,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "CBXRP / USD",
       "address": "0xEEe1a9D5A0C36d99972C057Cb959267e88Ab9160",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.8348313,
+      "ageSeconds": 6,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "ccUSDC / USDC Exchange Rate",
       "address": "0x1Bb54D3d4edBB52B83BC89Da5B176Facc90D46bc",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.155393,
+      "ageSeconds": 27166,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "CHF / USD",
       "address": "0x3A1d6444fb6a402470098E23DaD0B7E86E14252F",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.17647058,
+      "ageSeconds": 60101,
       "heartbeat": 86400,
-      "marketHours": "Forex",
-      "note": "read failed"
+      "marketHours": "Forex"
     },
     {
       "name": "Coinbase AAPL",
       "address": "0x787f13dEa48Db0897CbCDD985de77809D837F988",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 346.30008248,
+      "ageSeconds": 2303,
       "heartbeat": 86400,
-      "marketHours": "us_equities_24/5",
-      "note": "read failed"
+      "marketHours": "us_equities_24/5"
+    },
+    {
+      "name": "Coinbase AMD / USD",
+      "address": "0xCF5fc199F6Fd382c06268Eb68205C134E533baF1",
+      "status": "ok",
+      "value": 460.05852906,
+      "ageSeconds": 517,
+      "heartbeat": 86400,
+      "marketHours": "us_equities_24/5"
     },
     {
       "name": "Coinbase AMZN",
       "address": "0x06A8E4b3aBB3B7543d8396FB2B763d22820cB295",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 253.32864378,
+      "ageSeconds": 6514,
       "heartbeat": 86400,
-      "marketHours": "us_equities_24/5",
-      "note": "read failed"
+      "marketHours": "us_equities_24/5"
     },
     {
       "name": "Coinbase ANT / USD",
       "address": "0xeEDc7412E991a3F2BD693eb2aC7fB0F27d4660dA",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 115.57381972,
+      "ageSeconds": 670,
       "heartbeat": 86400,
-      "marketHours": "us_equities_24/5",
-      "note": "read failed"
+      "marketHours": "us_equities_24/5"
     },
     {
       "name": "Coinbase COIN",
       "address": "0x408e44f504A7371a345F03a73dDC96A4b48e8aa7",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 95.83424831,
+      "ageSeconds": 1052,
       "heartbeat": 86400,
-      "marketHours": "us_equities_24/5",
-      "note": "read failed"
+      "marketHours": "us_equities_24/5"
     },
     {
       "name": "Coinbase CRCL",
       "address": "0x0231cF2635D1E17bB5c2462cc7504Ba1fBd61f33",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 44.80855385,
+      "ageSeconds": 1051,
       "heartbeat": 86400,
-      "marketHours": "us_equities_24/5",
-      "note": "read failed"
+      "marketHours": "us_equities_24/5"
     },
     {
       "name": "Coinbase GOOGL",
       "address": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 285.63677652,
+      "ageSeconds": 4107,
       "heartbeat": 86400,
-      "marketHours": "us_equities_24/5",
-      "note": "read failed"
+      "marketHours": "us_equities_24/5"
     },
     {
       "name": "Coinbase GOOGL (24/7)",
       "address": "0xdD9b9EC942477AA672a15adF91AC5089BD86cD85",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 284.91840154,
+      "ageSeconds": 7957,
       "heartbeat": 86400,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "Coinbase INTC",
       "address": "0xAB657C39bac0D5886250D70849e2E3E008F2EECB",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 59.68661231,
+      "ageSeconds": 6015,
       "heartbeat": 86400,
-      "marketHours": "us_equities_24/5",
-      "note": "read failed"
+      "marketHours": "us_equities_24/5"
     },
     {
       "name": "Coinbase META",
       "address": "0x6526aE6797A76123638b863AeE4dD27Ba4E4b27D",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 615.17231887,
+      "ageSeconds": 7948,
       "heartbeat": 86400,
-      "marketHours": "us_equities_24/5",
-      "note": "read failed"
+      "marketHours": "us_equities_24/5"
     },
     {
       "name": "Coinbase MSFT",
       "address": "0xeB10A6c9aa7E537aEd766C08c35Dae35B321b18c",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 460.10759203,
+      "ageSeconds": 16039,
       "heartbeat": 86400,
-      "marketHours": "us_equities_24/5",
-      "note": "read failed"
+      "marketHours": "us_equities_24/5"
     },
     {
       "name": "Coinbase MSTR",
       "address": "0xB3cE282CD188b35DA0E38D8Bc7d58e33173D202a",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 69.95361606,
+      "ageSeconds": 2899,
       "heartbeat": 86400,
-      "marketHours": "us_equities_24/5",
-      "note": "read failed"
+      "marketHours": "us_equities_24/5"
+    },
+    {
+      "name": "Coinbase NFLX / USD",
+      "address": "0x47B87f45bD4b579c39384BfDEc9B22aF43946E23",
+      "status": "ok",
+      "value": 59.6171011,
+      "ageSeconds": 4242,
+      "heartbeat": 86400,
+      "marketHours": "us_equities_24/5"
+    },
+    {
+      "name": "Coinbase NOW / USD",
+      "address": "0x5DC18AD2c67B136f56B17352fFEC2B7685691269",
+      "status": "ok",
+      "value": 86.33910649,
+      "ageSeconds": 7938,
+      "heartbeat": 86400,
+      "marketHours": "us_equities_24/5"
     },
     {
       "name": "Coinbase NVDA",
       "address": "0x04689a41629776563E6822F76f2e57D148d28513",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 143.33595138,
+      "ageSeconds": 1465,
       "heartbeat": 86400,
-      "marketHours": "us_equities_24/5",
-      "note": "read failed"
+      "marketHours": "us_equities_24/5"
     },
     {
       "name": "Coinbase NVDA (24/7)",
       "address": "0x48D9731AF6cc55b879FE76a4Bd1A6c2C0bDaf944",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 143.72791476,
+      "ageSeconds": 6094,
       "heartbeat": 86400,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
+    },
+    {
+      "name": "Coinbase ORCL / USD",
+      "address": "0xA38eE6B67F266FdAcAcf7555226C792c75104687",
+      "status": "ok",
+      "value": 102.88227812,
+      "ageSeconds": 8017,
+      "heartbeat": 86400,
+      "marketHours": "us_equities_24/5"
+    },
+    {
+      "name": "Coinbase PLTR / USD",
+      "address": "0xe4A7ae370fbaed5B05F9bA1af56D2B5E10c8A0a5",
+      "status": "ok",
+      "value": 177.15297785,
+      "ageSeconds": 5722,
+      "heartbeat": 86400,
+      "marketHours": "us_equities_24/5"
     },
     {
       "name": "Coinbase SNDK",
       "address": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 760.80976624,
+      "ageSeconds": 1562,
       "heartbeat": 86400,
-      "marketHours": "us_equities_24/5",
-      "note": "read failed"
+      "marketHours": "us_equities_24/5"
     },
     {
       "name": "Coinbase SPCX",
       "address": "0x6A634B235903C4ad6376892180d6fF8612e3Fa68",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 135.23544271,
+      "ageSeconds": 4938,
       "heartbeat": 86400,
-      "marketHours": "us_equities_24/5",
-      "note": "read failed"
+      "marketHours": "us_equities_24/5"
     },
     {
       "name": "Coinbase TSLA",
       "address": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 414.03960322,
+      "ageSeconds": 9161,
       "heartbeat": 86400,
-      "marketHours": "us_equities_24/5",
-      "note": "read failed"
+      "marketHours": "us_equities_24/5"
     },
     {
       "name": "Coinbase TSLA (24/7)",
       "address": "0xa5Ccd0315346b9A8A1D0AFEcD7Cc4e820e405e96",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 414.17549353,
+      "ageSeconds": 9213,
       "heartbeat": 86400,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "Coinshift USPC Reserves",
       "address": "0xE1F1011D0043392174bF95F0725130E870AbACaa",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 34825540.36545352,
+      "ageSeconds": 63220,
       "heartbeat": 86400,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "COMP / USD",
       "address": "0x9DDa783DE64A9d1A60c49ca761EbE528C35BA428",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 17.565126,
+      "ageSeconds": 3566,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "CUSHY NAV",
       "address": "0x4f24d357baA4039d3e3392be1eA78B4B60284782",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 103.025996,
+      "ageSeconds": 47225,
       "heartbeat": 86400,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "DAI / USD",
       "address": "0x591e79239a7d679378eC8c847e5038150364C78F",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.99926115,
+      "ageSeconds": 36953,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "DEGEN / USD",
       "address": "0xE62BcE5D7CB9d16AB8b4D622538bc0A50A5799c2",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.00059602,
+      "ageSeconds": 2374,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "dlcBTC Proof of Reserves",
@@ -567,192 +559,173 @@
     {
       "name": "DOGE / USD",
       "address": "0x249d22434438889106DbB59a576a1787b115E52d",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.05566761,
+      "ageSeconds": 323,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "DOGE / USD",
       "address": "0x304adeae3041d6D0745249FD4583e8C542De67d6",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.055796,
+      "ageSeconds": 779,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "ETH / USD",
       "address": "0x50015f8b17fb2C290Dde41fDc246ed0dcEE93a8b",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1548.13425412,
+      "ageSeconds": 100,
       "heartbeat": 1200,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "ETH / USD",
       "address": "0x5731Ae06077c79A3B292498940211E0aE7130bd3",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1548.06921583,
+      "ageSeconds": 119,
       "heartbeat": 1200,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "ETH / USD",
       "address": "0xa4250cE1aA15Ff4cb5E5a8655293b65694e436Ed",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1548.21691579,
+      "ageSeconds": 321,
       "heartbeat": 1200,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "EUR / USD",
       "address": "0xc91D87E81faB8f93699ECf7Ee9B44D11e1D53F0F",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.08056,
+      "ageSeconds": 2387,
       "heartbeat": 3600,
-      "marketHours": "Forex",
-      "note": "read failed"
+      "marketHours": "Forex"
     },
     {
       "name": "EURC / USD",
       "address": "0x9867186e52d2F1C2c565CDA6E747101Fa56501e0",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.08010723,
+      "ageSeconds": 2675,
       "heartbeat": 3600,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "EURC / USD",
       "address": "0xDAe398520e2B67cd3f27aeF9Cf14D93D927f8250",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.08104033,
+      "ageSeconds": 16070,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "EURC / USD",
       "address": "0xa25cBF938Ace4b219a9d012971c7b4e898EF6c68",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.0810266513083653,
+      "ageSeconds": 16051,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "ezETH / ETH Exchange Rate",
       "address": "0xC4300B7CF0646F0Fe4C5B2ACFCCC4dCA1346f5d8",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.0906061616870395,
+      "ageSeconds": 61645,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "EZETH / ETH Exchange Rate",
       "address": "0x442f870a32Ea74C1A4630f7Dc357F8aBd552eF37",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.0906083123151094,
+      "ageSeconds": 40002,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "FRNT Proof of Reserves",
       "address": "0xB93901c344325f89630C56458eD1dD27a76a2FCd",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 968051.85,
+      "ageSeconds": 69441,
       "heartbeat": 86400,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "GBP / USD",
       "address": "0xCceA6576904C118037695eB71195a5425E69Fa15",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.29704,
+      "ageSeconds": 63965,
       "heartbeat": 86400,
-      "marketHours": "Forex",
-      "note": "read failed"
+      "marketHours": "Forex"
     },
     {
       "name": "GHO / USD",
       "address": "0x1B5FEF61Ff9B690364359b03cC07E060b12Bd3C1",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.99872599,
+      "ageSeconds": 39956,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "GHO / USD",
       "address": "0x42868EFcee13C0E71af89c04fF7d96f5bec479b0",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.99879445,
+      "ageSeconds": 60545,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "GLDY Reserves",
       "address": "0xf488FA1B4Ac8210bf0b2d212176ca28c48F86708",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 3803.968563,
+      "ageSeconds": 23503,
       "heartbeat": 86400,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "hBTC Reserves",
       "address": "0x7F137ff2C90880c5f23222eaa60A278B7D6a5308",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 215.50466,
+      "ageSeconds": 60107,
       "heartbeat": 86400,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "HOME / USD",
       "address": "0x121934C415937863d64ef93436169444633EE0d8",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.004226752326245788,
+      "ageSeconds": 551,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "HYPE / USD",
       "address": "0xEdB56c5DE751eD3182DDa337f7d9ab33cf091DcA",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 64.52867326,
+      "ageSeconds": 122,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "iBTC Proof of Reserves",
@@ -767,1132 +740,1019 @@
     {
       "name": "IDR / USD",
       "address": "0x05A6cF213EcC5501A11a08EBefA4A8a60313ef97",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.00005428,
+      "ageSeconds": 3469,
       "heartbeat": 3600,
-      "marketHours": "Forex_IDR",
-      "note": "read failed"
+      "marketHours": "Forex_IDR"
     },
     {
       "name": "inETH / ETH Exchange Rate",
       "address": "0x83ac12dBb5Bd7Fa597ab2FFEc9F2F13DeDdFe163",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.0401626314548724,
+      "ageSeconds": 61328,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "instETH / ETH Exchange Rate",
       "address": "0x9C6BF4884Ff0c7873652F7d5142FA3b9859a526D",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.090921938754256,
+      "ageSeconds": 59792,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "JITOSOL / USD",
       "address": "0x0ca181015d21A5ed19baFC17F2138883C2b16D54",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 88.317476,
+      "ageSeconds": 316,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "JITOSOL-SOL Calculated",
       "address": "0x4b28dFaF2aCaF982524a75409Ab59DFf85942Ad7",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.3148080847795378,
+      "ageSeconds": 59449,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "LBTC / BTC",
       "address": "0x1E6c22AAA11F507af12034A5Dc4126A6A25DC8d2",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.00025881,
+      "ageSeconds": 78759,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "LBTC / BTC Exchange Rate",
       "address": "0xBf4892f41c753c5E1b03e8a7B425bd2679a6C224",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.006274539055644,
+      "ageSeconds": 39972,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "LBTC / USD",
       "address": "0x9e07546c9Fe8868855CD04B26051a26D1599E270",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 51229.03380635,
+      "ageSeconds": 2556,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "LINK / ETH",
       "address": "0xc5E65227fe3385B88468F9A01600017cDC9F3A12",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.005488983670900797,
+      "ageSeconds": 2921,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "LINK / USD",
       "address": "0x17CAb8FE31E32f08326e5E27412894e49B0f9D65",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 8.5056117,
+      "ageSeconds": 3555,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "LTC / USD",
       "address": "0xa03A14F790eb8F5Ff73227278a3bb6eDE57Dc8c9",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 39.35752447,
+      "ageSeconds": 2092,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "MAMO / USD",
       "address": "0xeF7541b388a77C1709a3d44BfBfC5c1ED3F0Ac94",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.00380023,
+      "ageSeconds": 304,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "MEW / USD",
       "address": "0x9FB8b5A4b3FE655564f0c76616ae79DE90Cc7382",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.000290991417865194,
+      "ageSeconds": 699,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "MLN / USD",
       "address": "0x122b5334A8b55861dBc6729c294451471FbF318D",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.95586007,
+      "ageSeconds": 1281,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "MOG / USD",
       "address": "0x4aeb6D15769EaD32D0c5Be2940F40c7CFf53801d",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 7.3735e-8,
+      "ageSeconds": 335,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "MORPHO / USD",
       "address": "0xe95e258bb6615d47515Fc849f8542dA651f12bF6",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.601541,
+      "ageSeconds": 322,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "MXN / USD",
       "address": "0xb87Eba1aF247453930B71B87e948049882B1A95e",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.050574015071056494,
+      "ageSeconds": 9631,
       "heartbeat": 86400,
-      "marketHours": "Forex",
-      "note": "read failed"
+      "marketHours": "Forex"
     },
     {
       "name": "MXN / USD",
       "address": "0x9e8Ee77c76d4fa41306056D1C3196AF5da1600bd",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.05045989,
+      "ageSeconds": 642,
       "heartbeat": 3600,
-      "marketHours": "Forex",
-      "note": "read failed"
+      "marketHours": "Forex"
     },
     {
       "name": "NGN / USD",
       "address": "0xdfbb5Cbc88E382de007bfe6CE99C388176ED80aD",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.00073729,
+      "ageSeconds": 2198,
       "heartbeat": 3600,
-      "marketHours": "Forex_NGN",
-      "note": "read failed"
+      "marketHours": "Forex_NGN"
     },
     {
       "name": "nvHOME NAV",
       "address": "0xfa2343eAbf72E25AA01d954C2234e063e1a349f7",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.0104591574755295,
+      "ageSeconds": 40650,
       "heartbeat": 86400,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "NZD / USD",
       "address": "0x06bdFe07E71C476157FC025d3cCD4BBe08e83EF9",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.53757,
+      "ageSeconds": 2092,
       "heartbeat": 86400,
-      "marketHours": "Forex",
-      "note": "read failed"
+      "marketHours": "Forex"
     },
     {
       "name": "OP / USD",
       "address": "0x3E3A6bD129A63564FE7abde85FA67c3950569060",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.07212713,
+      "ageSeconds": 738,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "OUSD / USD",
       "address": "0xa718561C4592217b9fa301ADdD183FE4F347E096",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.99982217,
+      "ageSeconds": 59657,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "PAXG / USD",
       "address": "0xd49c546D32D5472a7F7704EC183128512a1B2fcb",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 3617.7596649,
+      "ageSeconds": 2783,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "PCE Price Index — Level",
       "address": "0x18A3fcA54FaC5B05837205bA4b823fc56191F793",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 132.703,
+      "ageSeconds": 757081,
       "heartbeat": 3024000,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "PCE Price Index — Percent Change (Annual Rate)",
       "address": "0x2a18E2d46Cb067b69e0759dB39b16597fC42D962",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 2.1,
+      "ageSeconds": 69402,
       "heartbeat": 3024000,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "PEPE / USD",
       "address": "0xB48ac6409C0c3718b956089b0fFE295A10ACDdad",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.00000326,
+      "ageSeconds": 316,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "PHP / USD",
       "address": "0x0396000dc82bfAEe746A9Ac6dC69dAd3223Ca9c6",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.01561689,
+      "ageSeconds": 16264,
       "heartbeat": 86400,
-      "marketHours": "Forex_PHP",
-      "note": "read failed"
+      "marketHours": "Forex_PHP"
     },
     {
       "name": "POL / USD",
       "address": "0x5E988c11a4f92155C30D9fb69Ed75597f712B113",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.06795193,
+      "ageSeconds": 90,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "pufETH / ETH Exchange Rate",
       "address": "0x69a1d14a4e58e97EDE8337DE61eEB2e4a55886E0",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.0782143496866583,
+      "ageSeconds": 59662,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "RDNT / USD",
       "address": "0xEf2E24ba6def99B5e0b71F6CDeaF294b02163094",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.00037256,
+      "ageSeconds": 6790,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "Real Final Sales to Private Domestic Purchasers — Level",
       "address": "0x65623109aA4561AD3cfF503542083548CeD7e085",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 21735.424,
+      "ageSeconds": 756921,
       "heartbeat": 3024000,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "Real Final Sales to Private Domestic Purchasers — Percent Change (Annual Rate)",
       "address": "0xe2b3688371130f333443428Cf03f27Ce0378F9dC",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 5.8,
+      "ageSeconds": 756998,
       "heartbeat": 3024000,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "Real GDP — Level",
       "address": "0x0df397aFE00085C138a99eFB39C498e08eB95aD1",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 24665.201,
+      "ageSeconds": 756973,
       "heartbeat": 3024000,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "Real GDP — Percent Change (Annual Rate)",
       "address": "0xe0eda54fC1362C0d7d0ff855E4fCEA79916Fe094",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 4.3,
+      "ageSeconds": 757026,
       "heartbeat": 3024000,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "RETH / ETH",
       "address": "0xf397bF97280B488cA19ee3093E81C0a77F02e9a5",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.1615980612341819,
+      "ageSeconds": 44368,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "rETH / ETH Exchange Rate",
       "address": "0x1E6A29666288a310326B37d823Fe4Ea3937424D2",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.1769481713324852,
+      "ageSeconds": 5377,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "RLUSD / USD",
       "address": "0x900E653c6b25eCf1eF43525fcCC5263E654085cc",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.99989671,
+      "ageSeconds": 60933,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "RSETH / ETH",
       "address": "0xd7221b10FBBC1e1ba95Fd0B4D031C15f7F365296",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.083930672420755,
+      "ageSeconds": 77133,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "rsETH / ETH Exchange Rate",
       "address": "0x99DAf760d2CFB770cc17e883dF45454FE421616b",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.0857461757207905,
+      "ageSeconds": 60492,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "rsETH / ETH Exchange Rate",
       "address": "0xAc0a5bB171350536207245afB0EB269b8195501B",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.0858101381366307,
+      "ageSeconds": 40002,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "RSR / USD",
       "address": "0xAa98aE504658766Dfe11F31c5D95a0bdcABDe0b1",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.0011471,
+      "ageSeconds": 30332,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "rswETH / ETH Exchange Rate",
       "address": "0x97b770B0200CCe161907a9cbe0C6B177679f8F7C",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.083816681009045,
+      "ageSeconds": 67075,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "rwaUSD NAV",
       "address": "0xD8B5397eDE8B83553BdFCCAA496dd771c5336D37",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1,
+      "ageSeconds": 54153,
       "heartbeat": 86400,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "SAVUSD / AVUSD Exchange Rate",
       "address": "0xAc5287ad4B1629a88964085FDD1F7d45f8032D33",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.2212434816132751,
+      "ageSeconds": 58647,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "sfrxETH-frxETH Exchange Rate",
       "address": "0x1Eba1d6941088c8FCE2CbcaC80754C77871aD093",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.1759955247089662,
+      "ageSeconds": 60756,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "SGD / USD",
       "address": "0x81575495532fB311Efc5C993B612564274F0949b",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.77255274,
+      "ageSeconds": 62393,
       "heartbeat": 86400,
-      "marketHours": "Forex",
-      "note": "read failed"
+      "marketHours": "Forex"
     },
     {
       "name": "SHIB / USD",
       "address": "0xC8D5D660bb585b68fa0263EeD7B4224a5FC99669",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.00000345,
+      "ageSeconds": 2915,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "SNX / USD",
       "address": "0xe3971Ed6F1A5903321479Ef3148B5950c0612075",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.13199974,
+      "ageSeconds": 1294,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "SOL / USD",
       "address": "0xDa5Fd22F9382e57534fEdA4fF544878aa1cf401f",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 67.22058155,
+      "ageSeconds": 328,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "SOL / USD",
       "address": "0x5D424D5a664a9f3c820F422297077d49877F9C93",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 67.16537753,
+      "ageSeconds": 311,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "SolvBTC.BBN / SolvBTC Exchange Rate",
       "address": "0x67283A47E470afbCcc4aC74ccC32401a81027691",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1,
+      "ageSeconds": 59854,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "STETH / ETH",
       "address": "0xf586d0728a47229e747d824a939000Cf21dEF5A0",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.9985700987193213,
+      "ageSeconds": 61878,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "SUI / USD",
       "address": "0x491a921c41d6a97C57426E0c0108a231cd6E5f60",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.64003558,
+      "ageSeconds": 339,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "SUPEROETHB / ETH",
       "address": "0x39C6E14CdE46D4FFD9F04Ff159e7ce8eC20E10B4",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.9992397818865132,
+      "ageSeconds": 60613,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "SUSD.INFRA / USD.INFRA Exchange Rate",
       "address": "0x305E34a9B9D544d822E5BEF37A1d3427cB80cb35",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.0168750348935613,
+      "ageSeconds": 48557,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "SUSDAI / USDAI Exchange Rate",
       "address": "0x1a42ec779Ed3e5249d9b83Ad6B51492953080Ad9",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.1301455114589736,
+      "ageSeconds": 45183,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "sUSDe / USD",
       "address": "0x79cf4a31B29D69191f0b6E97916eB93FEB81E533",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.2606908,
+      "ageSeconds": 17124,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "sUSDe / USDe Exchange Rate",
       "address": "0xdEd37FC1400B8022968441356f771639ad1B23aA",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.2614646991639646,
+      "ageSeconds": 61668,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "sUSDS / USDS Exchange Rate",
       "address": "0x906B24a339b848369B24Dc9Ed368b947fB9693bf",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.1184929082316413,
+      "ageSeconds": 60349,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "sUSDz / USDz Exchange Rate",
       "address": "0xD89c7fFB39C44b17EAecd8717a75A36c19C07582",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.2911622218574073,
+      "ageSeconds": 61817,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "swBTC / WBTC Exchange Rate",
       "address": "0xBD867487712ADeC5A59b9Ae475Ee942f652B4C91",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1,
+      "ageSeconds": 59826,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "syrupUSDC-USDC Exchange Rate",
       "address": "0x311D3A3faA1d5939c681E33C2CDAc041FF388EB2",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.1962513866201008,
+      "ageSeconds": 60152,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "SYZUSD / YZUSD Exchange Rate",
       "address": "0x3F9CEfb94A6443Eb5CdbF94927da8192a8793617",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.1001953731319059,
+      "ageSeconds": 59905,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "TBTC / USD",
       "address": "0x6D75BFB5A5885f841b132198C9f0bE8c872057BF",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 51133.40074788,
+      "ageSeconds": 31,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "Tenbin Aggregated Off-Chain Reserves",
       "address": "0x7b1C8C60c05913aF3Aa21BaE3B32A02Ab4f39Bd3",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 268484.6318538,
+      "ageSeconds": 2768,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "tETH / wstETH Exchange Rate",
       "address": "0x8004571d9f54dE016fc3D448e7AEe2d70947727A",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.0082690957033065,
+      "ageSeconds": 68589,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "TETH Reserves",
       "address": "0x0b68ac37a1668DAaab1882543368E076C38C40e9",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 5344.940119089115,
+      "ageSeconds": 34881,
       "heartbeat": 86400,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "TRUMP / USD",
       "address": "0x7bAfa1Af54f17cC0775a1Cf813B9fF5dED2C51E5",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.82721417,
+      "ageSeconds": 863,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "TRY / USD",
       "address": "0x29413773e7CD4Dfd6Ad89a50887877b88a6C592C",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.01960863,
+      "ageSeconds": 2785,
       "heartbeat": 3600,
-      "marketHours": "Forex",
-      "note": "read failed"
+      "marketHours": "Forex"
     },
     {
       "name": "ultraETHs / ETH Exchange Rate",
       "address": "0xbb9786e37D54251477EbC1325b04ACdCA18C2254",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1,
+      "ageSeconds": 61961,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "uniBTC / BTC Exchange Rate",
       "address": "0xbC7c5023eE571e4D9C4890C90a16be05c1EEf410",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.0299999999946814,
+      "ageSeconds": 52131,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "USD / ARS",
       "address": "0x9eb8a54d0590798880C665C7A6d51B95f4078Ad7",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1749.0437,
+      "ageSeconds": 40437,
       "heartbeat": 86400,
-      "marketHours": "Forex_ARS",
-      "note": "read failed"
+      "marketHours": "Forex_ARS"
     },
     {
       "name": "USDAI / USD",
       "address": "0xFCb2C36ac8A91cE9D3c94590ED239E1f683467fe",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.99959584,
+      "ageSeconds": 60033,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "USDC / USD",
       "address": "0x458138Fc0D67027E9A6778ef40a6ffC318c69061",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.99974337,
+      "ageSeconds": 40030,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "USDC / USD",
       "address": "0x7e860098F58bBFC8648a4311b374B1D669a2bc6B",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.99954738,
+      "ageSeconds": 67470,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "USDC / USD",
       "address": "0xd0Dc8c910565D94D408729D16bE5467B5d7633Ad",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.999700697046126,
+      "ageSeconds": 40002,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "USDe / USD",
       "address": "0x790181e93e9F4Eedb5b864860C12e4d2CffFe73B",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.99938615,
+      "ageSeconds": 1805,
       "heartbeat": 3600,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "USDO Reserves",
       "address": "0x5218Ebeb96bD2bAFe21F9b143f5672552629ba79",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 12167465.2078193,
+      "ageSeconds": 17792,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "USDS / USD",
       "address": "0x2330aaE3bca5F05169d5f4597964D44522F62930",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.99978182,
+      "ageSeconds": 61641,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "USDT / USD",
       "address": "0xf19d560eB8d2ADf07BD6D13ed03e1D11215721F9",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.99796897,
+      "ageSeconds": 67460,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "USDT / USD",
       "address": "0xE6c6bf78308C46bad5Cae5D0ed44b36370b4B00d",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.9985624266439598,
+      "ageSeconds": 39962,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "USDT / USD",
       "address": "0xE5fa3A4e4208858ADdf2CDb4e12651E89f1f1A70",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.99852211,
+      "ageSeconds": 40002,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "VIRTUAL / USD",
       "address": "0xEaf310161c9eF7c813A14f8FEF6Fb271434019F7",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.32230272,
+      "ageSeconds": 2589,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "VVV / USD",
       "address": "0xaABc55Ca55D70B034e4daA2551A224239890282F",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 21.73810345,
+      "ageSeconds": 1265,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "vyUSD-USD Exchange Rate",
       "address": "0x99C098FA069B120dd81E56c0f2178093cc7a851f",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.923628,
+      "ageSeconds": 3360,
       "heartbeat": 3600,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "WBTC / USD",
       "address": "0xCCADC697c55bbB68dc5bCdf8d3CBe83CdD4E071E",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 51143.57696399,
+      "ageSeconds": 2,
       "heartbeat": 1200,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "weETH / eETH Exchange Rate",
       "address": "0x35e9D7001819Ea3B39Da906aE6b06A62cfe2c181",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.109481702007562,
+      "ageSeconds": 60973,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "WEETH / EETH Exchange Rate",
       "address": "0xd71cdcAaea1Ce61146CD7257BE65412007a62819",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.1095208295924015,
+      "ageSeconds": 39972,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "weETH / ETH",
       "address": "0xFC1415403EbB0c693f9a7844b92aD2Ff24775C65",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.1080090658799309,
+      "ageSeconds": 59801,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "WELL / USD",
       "address": "0xc15d9944dAefE2dB03e53bef8DDA25a56832C5fe",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.00104877,
+      "ageSeconds": 61,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "wOETH / OETH Exchange Rate",
       "address": "0xe96EB1EDa83d18cbac224233319FA5071464e1b9",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.1750592068450587,
+      "ageSeconds": 61017,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "wrsETH-ETH Exchange Rate",
       "address": "0xe8dD07CCf5BC4922424140E44Eb970F5950725ef",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.0857461757207905,
+      "ageSeconds": 60553,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "WSTETH / ETH",
       "address": "0x43a5C292A453A3bF3606fa856197f09D7B74251a",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.2489025398866271,
+      "ageSeconds": 36166,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "WSTETH / STETH Exchange Rate",
       "address": "0xfd14a390149e23F972AbC9B7E31d3B1fdf508B38",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.2508278575867855,
+      "ageSeconds": 40002,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "wstETH-stETH Exchange Rate",
       "address": "0xB88BAc61a4Ca37C43a3725912B1f472c9A5bc061",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.2508278575867855,
+      "ageSeconds": 70004,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "wstUSR / stUSR Exchange Rate",
       "address": "0x0594c1a01375c1151c2ca78BE4870836EbFA9846",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.1329661589183153,
+      "ageSeconds": 60251,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "XAG / USD",
       "address": "0x7dBC779B2A6F9B9AaB83a2dED78A2F7E9e203f0c",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 43.1585,
+      "ageSeconds": 2707,
       "heartbeat": 86400,
-      "marketHours": "Precious_Metals",
-      "note": "read failed"
+      "marketHours": "Precious_Metals"
     },
     {
       "name": "XAU / USD",
       "address": "0x5213eBB69743b85644dbB6E25cdF994aFBb8cF31",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 3633.645,
+      "ageSeconds": 2707,
       "heartbeat": 86400,
-      "marketHours": "Precious_Metals",
-      "note": "read failed"
+      "marketHours": "Precious_Metals"
     },
     {
       "name": "XDC / USD",
       "address": "0x237A94A589DD38DF7e50CeFDa0b8916a54d01ecC",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.026174,
+      "ageSeconds": 419,
       "heartbeat": 14400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "XGLD / XAUT Exchange Rate",
       "address": "0xDbc71D0ca5F37dB7A9a45E5c0C46FfFe5E7C24B5",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.01408,
+      "ageSeconds": 43866,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "XRP / USD",
       "address": "0xF35059FB4471333F81E4F39fA40260FF53Dc340b",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.83612721,
+      "ageSeconds": 298,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "XRP / USD",
       "address": "0x281F1D237Fa1382d96f7A4fd190500D182042e3b",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.83622,
+      "ageSeconds": 289,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "xSolvBTC NAV",
       "address": "0x17738F7dacFc1De7d06f22cC52211EBf68744dBA",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1,
+      "ageSeconds": 60636,
       "heartbeat": 86400,
-      "marketHours": null,
-      "note": "read failed"
+      "marketHours": null
     },
     {
       "name": "YBTC-BTC Exchange Rate",
       "address": "0x95Eba7bE2f755a298984bd714822994f1d4B6313",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.01152226,
+      "ageSeconds": 60935,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "YETH-ETH Exchange Rate",
       "address": "0xaE95742Cf839529798Bcd1610c6E0AFEBA0cBC03",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.9466462083256877,
+      "ageSeconds": 61625,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "YFI / USD",
       "address": "0xD40e758b5eC80820B68DFC302fc5Ce1239083548",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1503.68056309,
+      "ageSeconds": 688,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "ynETH / ETH Exchange Rate",
       "address": "0xb4482096e3cdE116C15fC0D700a73a58FEdeB8c0",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.0828207526721598,
+      "ageSeconds": 38121,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "ynETHx / ETH Exchange Rate",
       "address": "0x4e7dB2f9a28348AB48a968dd4217D565D1F15Ba4",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 1.101551645899135,
+      "ageSeconds": 47906,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "yUSD / USD Exchange Rate",
       "address": "0xc1a849217F3BaB97F1a46b990e369D6705B4be96",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.998454,
+      "ageSeconds": 579,
       "heartbeat": 3600,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "ZAR / USD",
       "address": "0x2ecc8A8B370fC6a217166b2782a35339bEBEe98B",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.05698752,
+      "ageSeconds": 2091,
       "heartbeat": 3600,
-      "marketHours": "Forex",
-      "note": "read failed"
+      "marketHours": "Forex"
     },
     {
       "name": "ZEC / USD",
       "address": "0x69e5BC4988a9AF30Ec827C5609c0D41028446ec0",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 905.0837,
+      "ageSeconds": 147,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     },
     {
       "name": "ZRO / USD",
       "address": "0xdc31a4CCfCA039BeC6222e20BE7770E12581bfEB",
-      "status": "error",
-      "value": null,
-      "ageSeconds": null,
+      "status": "ok",
+      "value": 0.88022605,
+      "ageSeconds": 696,
       "heartbeat": 86400,
-      "marketHours": "Crypto",
-      "note": "read failed"
+      "marketHours": "Crypto"
     }
   ]
 }
