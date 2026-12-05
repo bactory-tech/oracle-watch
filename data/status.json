@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-05T17:05:33.000Z",
-  "block": "66499787",
+  "checkedAt": "2026-12-05T23:11:27.000Z",
+  "block": "66609559",
   "sequencer": {
     "up": true,
     "since": 1782491507
@@ -10,16 +10,16 @@
     "invalid": 0,
     "stale": 1,
     "late": 0,
-    "paused": 0,
-    "ok": 193
+    "paused": 1,
+    "ok": 192
   },
   "feeds": [
     {
       "name": "AAVE / USD",
       "address": "0x65B5d02E1Fff839b8B67Fa26F8540e5f11454316",
       "status": "ok",
-      "value": 74.5928968,
-      "ageSeconds": 177,
+      "value": 75.866826,
+      "ageSeconds": 69,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -27,8 +27,8 @@
       "name": "AAVE / USD",
       "address": "0x3d6774EF702A10b20FCa8Ed40FC022f7E4938e07",
       "status": "ok",
-      "value": 74.71981,
-      "ageSeconds": 60,
+      "value": 75.64313,
+      "ageSeconds": 702,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -37,7 +37,7 @@
       "address": "0xd9c5B59A913d75AC44EB51b7E0F3f5B58816ECAc",
       "status": "ok",
       "value": 0,
-      "ageSeconds": 6202,
+      "ageSeconds": 28156,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -45,8 +45,8 @@
       "name": "ADA / USD",
       "address": "0x5299a0e1e79BaebA0EAB96C10727DF35489aAA38",
       "status": "ok",
-      "value": 0.12067853,
-      "ageSeconds": 73,
+      "value": 0.12101,
+      "ageSeconds": 84,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -54,8 +54,8 @@
       "name": "ADA / USD",
       "address": "0xf4DF589BeAbE63fEF977c73b9150BD2bdA1e346C",
       "status": "ok",
-      "value": 0.120174,
-      "ageSeconds": 449,
+      "value": 0.12087829,
+      "ageSeconds": 222,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -63,8 +63,8 @@
       "name": "AERO / USD",
       "address": "0x4EC5970fC728C5f65ba413992CD5fF6FD70fcfF0",
       "status": "ok",
-      "value": 0.29530473,
-      "ageSeconds": 245,
+      "value": 0.31043726,
+      "ageSeconds": 47,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -72,8 +72,8 @@
       "name": "AMP / USD",
       "address": "0x1688e4B274a4CC9fD398EbA6Ae4dfb6528A9D2bc",
       "status": "ok",
-      "value": 0.000415,
-      "ageSeconds": 200,
+      "value": 0.0004228,
+      "ageSeconds": 451,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -81,8 +81,8 @@
       "name": "APT / USD",
       "address": "0x88a98431C25329AA422B21D147c1518b34dD36F4",
       "status": "ok",
-      "value": 0.31070709,
-      "ageSeconds": 457,
+      "value": 0.31919,
+      "ageSeconds": 49,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -90,8 +90,8 @@
       "name": "APXUSD / USD Exchange Rate",
       "address": "0x2B5f2D558BEb94d2FE5D97f53b564B5e17715c39",
       "status": "ok",
-      "value": 0.886566,
-      "ageSeconds": 73753,
+      "value": 0.887536,
+      "ageSeconds": 9287,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -100,7 +100,7 @@
       "address": "0xB366E8Efb9661323ff477CedF70f55F897D6cFeA",
       "status": "ok",
       "value": 26418.47262214,
-      "ageSeconds": 68498,
+      "ageSeconds": 3722,
       "heartbeat": 86400,
       "marketHours": null
     },
@@ -108,8 +108,8 @@
       "name": "ARS / USD",
       "address": "0xaf992a6ad37b4878cF9c31f082B178860e268cE3",
       "status": "ok",
-      "value": 0.00056629,
-      "ageSeconds": 4855,
+      "value": 0.00056555,
+      "ageSeconds": 7688,
       "heartbeat": 86400,
       "marketHours": "Forex_ARS"
     },
@@ -118,7 +118,7 @@
       "address": "0x4F2fe331C8EB0fb8A84A4d893C87Cf28A36Ab093",
       "status": "stale",
       "value": 1117397.17,
-      "ageSeconds": 1872853,
+      "ageSeconds": 1894807,
       "heartbeat": 86400,
       "marketHours": "Crypto",
       "note": "more than two heartbeats without an update"
@@ -128,7 +128,7 @@
       "address": "0x46e51B8cA41d709928EdA9Ae43e42193E6CDf229",
       "status": "ok",
       "value": 0.6584,
-      "ageSeconds": 35427,
+      "ageSeconds": 57381,
       "heartbeat": 86400,
       "marketHours": "Forex"
     },
@@ -136,8 +136,8 @@
       "name": "AVAX / USD",
       "address": "0xE70f2D34Fd04046aaEC26a198A35dD8F2dF5cd92",
       "status": "ok",
-      "value": 5.265158,
-      "ageSeconds": 425,
+      "value": 5.29313,
+      "ageSeconds": 707,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -145,8 +145,8 @@
       "name": "AVNT / USD",
       "address": "0x50997b806B574501cC34a2a6d845e4dc1Bd9Aa8c",
       "status": "ok",
-      "value": 0.04566,
-      "ageSeconds": 437,
+      "value": 0.046691,
+      "ageSeconds": 1410,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -154,8 +154,8 @@
       "name": "AXL / USD",
       "address": "0x676C4C6C31D97A5581D3204C04A8125B350E2F9D",
       "status": "ok",
-      "value": 0.02130843,
-      "ageSeconds": 91,
+      "value": 0.02179,
+      "ageSeconds": 524,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -163,8 +163,8 @@
       "name": "BNB / USD",
       "address": "0x4b7836916781CAAfbb7Bd1E5FDd20ED544B453b1",
       "status": "ok",
-      "value": 421.67715,
-      "ageSeconds": 424,
+      "value": 422.52955,
+      "ageSeconds": 735,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -173,7 +173,7 @@
       "address": "0x0b0E64c05083FdF9ED7C5D3d8262c4216eFc9394",
       "status": "ok",
       "value": 0.17535169,
-      "ageSeconds": 212,
+      "ageSeconds": 553,
       "heartbeat": 3600,
       "marketHours": "Forex_BRL"
     },
@@ -181,8 +181,8 @@
       "name": "BTC / USD",
       "address": "0x32F587986D3fb47601157c19615d568BeD0BCabc",
       "status": "ok",
-      "value": 43246.95464256,
-      "ageSeconds": 29,
+      "value": 43109.71327081,
+      "ageSeconds": 40,
       "heartbeat": 1200,
       "marketHours": "Crypto"
     },
@@ -190,8 +190,8 @@
       "name": "BTC / USD",
       "address": "0xC01502b887D09B0f329981764268fC32a94cB453",
       "status": "ok",
-      "value": 43217.97553467,
-      "ageSeconds": 23,
+      "value": 43080.7239153,
+      "ageSeconds": 64,
       "heartbeat": 1200,
       "marketHours": "Crypto"
     },
@@ -199,8 +199,8 @@
       "name": "BTC / USD",
       "address": "0x8D9e0911A532e2a3C005667B475E6F9742355f2b",
       "status": "ok",
-      "value": 43158.09213947,
-      "ageSeconds": 8,
+      "value": 43094.187,
+      "ageSeconds": 48,
       "heartbeat": 1200,
       "marketHours": "Crypto"
     },
@@ -209,7 +209,7 @@
       "address": "0xA840145F87572E82519d578b1F36340368a25D5d",
       "status": "ok",
       "value": 0.70250125,
-      "ageSeconds": 1345,
+      "ageSeconds": 1687,
       "heartbeat": 3600,
       "marketHours": "Forex"
     },
@@ -217,8 +217,8 @@
       "name": "cbBTC / USD",
       "address": "0x07DA0E54543a844a80ABE69c8A12F22B3aA59f9D",
       "status": "ok",
-      "value": 43364.59784353,
-      "ageSeconds": 262,
+      "value": 42979.53655195,
+      "ageSeconds": 94,
       "heartbeat": 1200,
       "marketHours": "Crypto"
     },
@@ -226,8 +226,8 @@
       "name": "CBBTC / USD",
       "address": "0x10509b4053385b49145Fab2D6B1c58e96Eac5b79",
       "status": "ok",
-      "value": 43323.39554436104,
-      "ageSeconds": 280,
+      "value": 43061.96515191198,
+      "ageSeconds": 51,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -235,8 +235,8 @@
       "name": "cbBTC Reserves",
       "address": "0x0F8E057D1D7b282EF968D26E9cB432617dF52519",
       "status": "ok",
-      "value": 106414.93475276,
-      "ageSeconds": 12983,
+      "value": 105835.76013167,
+      "ageSeconds": 19509,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -244,8 +244,8 @@
       "name": "CBDOGE / USD",
       "address": "0x95051De9Db5Cac61682f64505006f2991dEaB3c2",
       "status": "ok",
-      "value": 0.04341086,
-      "ageSeconds": 49,
+      "value": 0.04434268,
+      "ageSeconds": 32,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -254,7 +254,7 @@
       "address": "0x806b4Ac04501c29769051e42783cF04dCE41440b",
       "status": "ok",
       "value": 1.1382563980890807,
-      "ageSeconds": 63215,
+      "ageSeconds": 85169,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -262,8 +262,8 @@
       "name": "CBETH / USD",
       "address": "0xd7818272B9e248357d13057AAb0B417aF31E817d",
       "status": "ok",
-      "value": 1499.19017719,
-      "ageSeconds": 13,
+      "value": 1513.19865011,
+      "ageSeconds": 23,
       "heartbeat": 1200,
       "marketHours": "Crypto"
     },
@@ -272,7 +272,7 @@
       "address": "0x868a501e68F3D1E89CfC0D22F6b22E8dabce5F04",
       "status": "ok",
       "value": 1.1456421226768363,
-      "ageSeconds": 8515,
+      "ageSeconds": 30469,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -280,8 +280,8 @@
       "name": "CBXRP / USD",
       "address": "0xEEe1a9D5A0C36d99972C057Cb959267e88Ab9160",
       "status": "ok",
-      "value": 0.72893795,
-      "ageSeconds": 75,
+      "value": 0.73022411,
+      "ageSeconds": 207,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -290,7 +290,7 @@
       "address": "0x1Bb54D3d4edBB52B83BC89Da5B176Facc90D46bc",
       "status": "ok",
       "value": 1.155756,
-      "ageSeconds": 60529,
+      "ageSeconds": 82483,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -299,25 +299,26 @@
       "address": "0x3A1d6444fb6a402470098E23DaD0B7E86E14252F",
       "status": "ok",
       "value": 1.1734312,
-      "ageSeconds": 12803,
+      "ageSeconds": 34757,
       "heartbeat": 86400,
       "marketHours": "Forex"
     },
     {
       "name": "Coinbase AAPL",
       "address": "0x787f13dEa48Db0897CbCDD985de77809D837F988",
-      "status": "ok",
+      "status": "paused",
       "value": 346.13313969,
-      "ageSeconds": 80182,
+      "ageSeconds": 102136,
       "heartbeat": 86400,
-      "marketHours": "us_equities_24/5"
+      "marketHours": "us_equities_24/5",
+      "note": "market-hours feed (us_equities_24/5); old prices are expected while that market is closed"
     },
     {
       "name": "Coinbase AMD / USD",
       "address": "0xCF5fc199F6Fd382c06268Eb68205C134E533baF1",
       "status": "ok",
       "value": 442.961,
-      "ageSeconds": 61705,
+      "ageSeconds": 83659,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -326,7 +327,7 @@
       "address": "0x06A8E4b3aBB3B7543d8396FB2B763d22820cB295",
       "status": "ok",
       "value": 252.44,
-      "ageSeconds": 60853,
+      "ageSeconds": 82807,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -335,7 +336,7 @@
       "address": "0xeEDc7412E991a3F2BD693eb2aC7fB0F27d4660dA",
       "status": "ok",
       "value": 125.32,
-      "ageSeconds": 58706,
+      "ageSeconds": 80660,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -344,7 +345,7 @@
       "address": "0x408e44f504A7371a345F03a73dDC96A4b48e8aa7",
       "status": "ok",
       "value": 88.72,
-      "ageSeconds": 58189,
+      "ageSeconds": 80143,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -353,7 +354,7 @@
       "address": "0x0231cF2635D1E17bB5c2462cc7504Ba1fBd61f33",
       "status": "ok",
       "value": 43.335,
-      "ageSeconds": 58078,
+      "ageSeconds": 80032,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -362,7 +363,7 @@
       "address": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2",
       "status": "ok",
       "value": 282.31642666,
-      "ageSeconds": 64648,
+      "ageSeconds": 86602,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -370,8 +371,8 @@
       "name": "Coinbase GOOGL (24/7)",
       "address": "0xdD9b9EC942477AA672a15adF91AC5089BD86cD85",
       "status": "ok",
-      "value": 278.97065197,
-      "ageSeconds": 1903,
+      "value": 281.78461712,
+      "ageSeconds": 16623,
       "heartbeat": 86400,
       "marketHours": null
     },
@@ -380,7 +381,7 @@
       "address": "0xAB657C39bac0D5886250D70849e2E3E008F2EECB",
       "status": "ok",
       "value": 57.185,
-      "ageSeconds": 64665,
+      "ageSeconds": 86619,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -389,7 +390,7 @@
       "address": "0x6526aE6797A76123638b863AeE4dD27Ba4E4b27D",
       "status": "ok",
       "value": 617.80980313,
-      "ageSeconds": 60537,
+      "ageSeconds": 82491,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -398,7 +399,7 @@
       "address": "0xeB10A6c9aa7E537aEd766C08c35Dae35B321b18c",
       "status": "ok",
       "value": 447.855,
-      "ageSeconds": 61949,
+      "ageSeconds": 83903,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -407,7 +408,7 @@
       "address": "0xB3cE282CD188b35DA0E38D8Bc7d58e33173D202a",
       "status": "ok",
       "value": 61.105,
-      "ageSeconds": 57992,
+      "ageSeconds": 79946,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -416,7 +417,7 @@
       "address": "0x47B87f45bD4b579c39384BfDEc9B22aF43946E23",
       "status": "ok",
       "value": 57.73,
-      "ageSeconds": 61017,
+      "ageSeconds": 82971,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -425,7 +426,7 @@
       "address": "0x5DC18AD2c67B136f56B17352fFEC2B7685691269",
       "status": "ok",
       "value": 83.7,
-      "ageSeconds": 64715,
+      "ageSeconds": 86669,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -434,7 +435,7 @@
       "address": "0x04689a41629776563E6822F76f2e57D148d28513",
       "status": "ok",
       "value": 134.07948788,
-      "ageSeconds": 65025,
+      "ageSeconds": 86979,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -442,8 +443,8 @@
       "name": "Coinbase NVDA (24/7)",
       "address": "0x48D9731AF6cc55b879FE76a4Bd1A6c2C0bDaf944",
       "status": "ok",
-      "value": 132.3475173,
-      "ageSeconds": 2406,
+      "value": 133.68202926,
+      "ageSeconds": 5781,
       "heartbeat": 86400,
       "marketHours": null
     },
@@ -452,7 +453,7 @@
       "address": "0xA38eE6B67F266FdAcAcf7555226C792c75104687",
       "status": "ok",
       "value": 96.62886387,
-      "ageSeconds": 62572,
+      "ageSeconds": 84526,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -461,7 +462,7 @@
       "address": "0xe4A7ae370fbaed5B05F9bA1af56D2B5E10c8A0a5",
       "status": "ok",
       "value": 174.84,
-      "ageSeconds": 60905,
+      "ageSeconds": 82859,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -470,7 +471,7 @@
       "address": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA",
       "status": "ok",
       "value": 789.96,
-      "ageSeconds": 60409,
+      "ageSeconds": 82363,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -479,7 +480,7 @@
       "address": "0x6A634B235903C4ad6376892180d6fF8612e3Fa68",
       "status": "ok",
       "value": 130.41,
-      "ageSeconds": 58441,
+      "ageSeconds": 80395,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -488,7 +489,7 @@
       "address": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
       "status": "ok",
       "value": 405.884,
-      "ageSeconds": 64497,
+      "ageSeconds": 86451,
       "heartbeat": 86400,
       "marketHours": "us_equities_24/5"
     },
@@ -496,8 +497,8 @@
       "name": "Coinbase TSLA (24/7)",
       "address": "0xa5Ccd0315346b9A8A1D0AFEcD7Cc4e820e405e96",
       "status": "ok",
-      "value": 405.48322571,
-      "ageSeconds": 14180,
+      "value": 407.51580764,
+      "ageSeconds": 18515,
       "heartbeat": 86400,
       "marketHours": null
     },
@@ -506,7 +507,7 @@
       "address": "0xE1F1011D0043392174bF95F0725130E870AbACaa",
       "status": "ok",
       "value": 34807935.06068413,
-      "ageSeconds": 10165,
+      "ageSeconds": 32119,
       "heartbeat": 86400,
       "marketHours": null
     },
@@ -514,8 +515,8 @@
       "name": "COMP / USD",
       "address": "0x9DDa783DE64A9d1A60c49ca761EbE528C35BA428",
       "status": "ok",
-      "value": 11.63934975,
-      "ageSeconds": 69,
+      "value": 11.12455811,
+      "ageSeconds": 321,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -524,7 +525,7 @@
       "address": "0x4f24d357baA4039d3e3392be1eA78B4B60284782",
       "status": "ok",
       "value": 103.025996,
-      "ageSeconds": 80601,
+      "ageSeconds": 16137,
       "heartbeat": 86400,
       "marketHours": null
     },
@@ -532,8 +533,8 @@
       "name": "DAI / USD",
       "address": "0x591e79239a7d679378eC8c847e5038150364C78F",
       "status": "ok",
-      "value": 0.99956798,
-      "ageSeconds": 70317,
+      "value": 1.000067,
+      "ageSeconds": 5852,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -541,8 +542,8 @@
       "name": "DEGEN / USD",
       "address": "0xE62BcE5D7CB9d16AB8b4D622538bc0A50A5799c2",
       "status": "ok",
-      "value": 0.00047944,
-      "ageSeconds": 179,
+      "value": 0.00045923,
+      "ageSeconds": 551,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -560,8 +561,8 @@
       "name": "DOGE / USD",
       "address": "0x249d22434438889106DbB59a576a1787b115E52d",
       "status": "ok",
-      "value": 0.04354571,
-      "ageSeconds": 68,
+      "value": 0.04431058,
+      "ageSeconds": 20,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -569,8 +570,8 @@
       "name": "DOGE / USD",
       "address": "0x304adeae3041d6D0745249FD4583e8C542De67d6",
       "status": "ok",
-      "value": 0.04341494,
-      "ageSeconds": 162,
+      "value": 0.04427729,
+      "ageSeconds": 84,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -578,8 +579,8 @@
       "name": "ETH / USD",
       "address": "0x50015f8b17fb2C290Dde41fDc246ed0dcEE93a8b",
       "status": "ok",
-      "value": 1311.84291336,
-      "ageSeconds": 2,
+      "value": 1326.4812112,
+      "ageSeconds": 43,
       "heartbeat": 1200,
       "marketHours": "Crypto"
     },
@@ -587,8 +588,8 @@
       "name": "ETH / USD",
       "address": "0x5731Ae06077c79A3B292498940211E0aE7130bd3",
       "status": "ok",
-      "value": 1312.7399999999998,
-      "ageSeconds": 13,
+      "value": 1326.9212789039823,
+      "ageSeconds": 26,
       "heartbeat": 1200,
       "marketHours": "Crypto"
     },
@@ -596,8 +597,8 @@
       "name": "ETH / USD",
       "address": "0xa4250cE1aA15Ff4cb5E5a8655293b65694e436Ed",
       "status": "ok",
-      "value": 1312.10151391,
-      "ageSeconds": 5,
+      "value": 1326.38447103,
+      "ageSeconds": 17,
       "heartbeat": 1200,
       "marketHours": "Crypto"
     },
@@ -606,7 +607,7 @@
       "address": "0xc91D87E81faB8f93699ECf7Ee9B44D11e1D53F0F",
       "status": "ok",
       "value": 1.08271,
-      "ageSeconds": 866,
+      "ageSeconds": 1208,
       "heartbeat": 3600,
       "marketHours": "Forex"
     },
@@ -614,8 +615,8 @@
       "name": "EURC / USD",
       "address": "0x9867186e52d2F1C2c565CDA6E747101Fa56501e0",
       "status": "ok",
-      "value": 1.07871314,
-      "ageSeconds": 2689,
+      "value": 1.07807342,
+      "ageSeconds": 3031,
       "heartbeat": 3600,
       "marketHours": "Crypto"
     },
@@ -624,7 +625,7 @@
       "address": "0xDAe398520e2B67cd3f27aeF9Cf14D93D927f8250",
       "status": "ok",
       "value": 1.07784049,
-      "ageSeconds": 5004,
+      "ageSeconds": 26958,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -633,7 +634,7 @@
       "address": "0xa25cBF938Ace4b219a9d012971c7b4e898EF6c68",
       "status": "ok",
       "value": 1.0779813277843344,
-      "ageSeconds": 5080,
+      "ageSeconds": 27034,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -642,7 +643,7 @@
       "address": "0xC4300B7CF0646F0Fe4C5B2ACFCCC4dCA1346f5d8",
       "status": "ok",
       "value": 1.0908500497218858,
-      "ageSeconds": 8589,
+      "ageSeconds": 30543,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -650,8 +651,8 @@
       "name": "EZETH / ETH Exchange Rate",
       "address": "0x442f870a32Ea74C1A4630f7Dc357F8aBd552eF37",
       "status": "ok",
-      "value": 1.0906914595357162,
-      "ageSeconds": 73365,
+      "value": 1.0908501653084444,
+      "ageSeconds": 8895,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -660,7 +661,7 @@
       "address": "0xB93901c344325f89630C56458eD1dD27a76a2FCd",
       "status": "ok",
       "value": 968051.85,
-      "ageSeconds": 16385,
+      "ageSeconds": 38339,
       "heartbeat": 86400,
       "marketHours": null
     },
@@ -669,7 +670,7 @@
       "address": "0xCceA6576904C118037695eB71195a5425E69Fa15",
       "status": "ok",
       "value": 1.298735,
-      "ageSeconds": 10908,
+      "ageSeconds": 32862,
       "heartbeat": 86400,
       "marketHours": "Forex"
     },
@@ -677,8 +678,8 @@
       "name": "GHO / USD",
       "address": "0x1B5FEF61Ff9B690364359b03cC07E060b12Bd3C1",
       "status": "ok",
-      "value": 0.998969,
-      "ageSeconds": 73318,
+      "value": 0.999494,
+      "ageSeconds": 8849,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -687,7 +688,7 @@
       "address": "0x42868EFcee13C0E71af89c04fF7d96f5bec479b0",
       "status": "ok",
       "value": 0.99943567,
-      "ageSeconds": 7503,
+      "ageSeconds": 29457,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -696,7 +697,7 @@
       "address": "0xf488FA1B4Ac8210bf0b2d212176ca28c48F86708",
       "status": "ok",
       "value": 3803.968563,
-      "ageSeconds": 56866,
+      "ageSeconds": 78820,
       "heartbeat": 86400,
       "marketHours": null
     },
@@ -704,8 +705,8 @@
       "name": "HASTRAAUTO-WYLDS Exchange Rate",
       "address": "0x8171a7b9c323518eAEeE98C479C332D01adEe33d",
       "status": "ok",
-      "value": 1.0403175469286208,
-      "ageSeconds": 75885,
+      "value": 1.0406571038617605,
+      "ageSeconds": 11421,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -713,8 +714,8 @@
       "name": "HASTRAPRIME / WYLDS Exchange Rate",
       "address": "0x6E6F7EA83Ff6DBF0e2b4527624f1D024d79E5e0d",
       "status": "ok",
-      "value": 1.074132538303621,
-      "ageSeconds": 75869,
+      "value": 1.0743907229708456,
+      "ageSeconds": 11404,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -722,8 +723,8 @@
       "name": "HASTRASMB-WYLDS Exchange Rate",
       "address": "0x59Cb875d5D5580f4F646701F014a020cd9b37EbC",
       "status": "ok",
-      "value": 1.0165769661164445,
-      "ageSeconds": 75921,
+      "value": 1.0167680324034665,
+      "ageSeconds": 11455,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -732,7 +733,7 @@
       "address": "0x7F137ff2C90880c5f23222eaa60A278B7D6a5308",
       "status": "ok",
       "value": 215.50466,
-      "ageSeconds": 7053,
+      "ageSeconds": 29007,
       "heartbeat": 86400,
       "marketHours": null
     },
@@ -740,8 +741,8 @@
       "name": "HOME / USD",
       "address": "0x121934C415937863d64ef93436169444633EE0d8",
       "status": "ok",
-      "value": 0.00309484036031669,
-      "ageSeconds": 414,
+      "value": 0.00314524731952265,
+      "ageSeconds": 275,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -749,8 +750,8 @@
       "name": "HYPE / USD",
       "address": "0xEdB56c5DE751eD3182DDa337f7d9ab33cf091DcA",
       "status": "ok",
-      "value": 57.8209,
-      "ageSeconds": 449,
+      "value": 58.99664897,
+      "ageSeconds": 131,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -769,7 +770,7 @@
       "address": "0x05A6cF213EcC5501A11a08EBefA4A8a60313ef97",
       "status": "ok",
       "value": 0.00005436,
-      "ageSeconds": 631,
+      "ageSeconds": 974,
       "heartbeat": 3600,
       "marketHours": "Forex_IDR"
     },
@@ -778,7 +779,7 @@
       "address": "0x83ac12dBb5Bd7Fa597ab2FFEc9F2F13DeDdFe163",
       "status": "ok",
       "value": 1.0401626314548724,
-      "ageSeconds": 8274,
+      "ageSeconds": 30228,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -787,7 +788,7 @@
       "address": "0x9C6BF4884Ff0c7873652F7d5142FA3b9859a526D",
       "status": "ok",
       "value": 1.090921938754256,
-      "ageSeconds": 6734,
+      "ageSeconds": 28688,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -795,8 +796,8 @@
       "name": "JITOSOL / USD",
       "address": "0x0ca181015d21A5ed19baFC17F2138883C2b16D54",
       "status": "ok",
-      "value": 73.11560620209299,
-      "ageSeconds": 421,
+      "value": 73.66948735763094,
+      "ageSeconds": 702,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -805,7 +806,7 @@
       "address": "0x4b28dFaF2aCaF982524a75409Ab59DFf85942Ad7",
       "status": "ok",
       "value": 1.315188946422085,
-      "ageSeconds": 6389,
+      "ageSeconds": 28343,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -814,7 +815,7 @@
       "address": "0x1E6c22AAA11F507af12034A5Dc4126A6A25DC8d2",
       "status": "ok",
       "value": 1.00225,
-      "ageSeconds": 25703,
+      "ageSeconds": 47657,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -822,8 +823,8 @@
       "name": "LBTC / BTC Exchange Rate",
       "address": "0xBf4892f41c753c5E1b03e8a7B425bd2679a6C224",
       "status": "ok",
-      "value": 1.0064145363021781,
-      "ageSeconds": 73335,
+      "value": 1.0065645543295267,
+      "ageSeconds": 8864,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -831,8 +832,8 @@
       "name": "LBTC / USD",
       "address": "0x9e07546c9Fe8868855CD04B26051a26D1599E270",
       "status": "ok",
-      "value": 43346.08069657,
-      "ageSeconds": 272,
+      "value": 42847.0041873,
+      "ageSeconds": 614,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -840,8 +841,8 @@
       "name": "LINK / ETH",
       "address": "0xc5E65227fe3385B88468F9A01600017cDC9F3A12",
       "status": "ok",
-      "value": 0.00547275479523053,
-      "ageSeconds": 794,
+      "value": 0.00547333,
+      "ageSeconds": 4137,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -849,8 +850,8 @@
       "name": "LINK / USD",
       "address": "0x17CAb8FE31E32f08326e5E27412894e49B0f9D65",
       "status": "ok",
-      "value": 7.15138,
-      "ageSeconds": 447,
+      "value": 7.24688816,
+      "ageSeconds": 398,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -858,8 +859,8 @@
       "name": "LTC / USD",
       "address": "0xa03A14F790eb8F5Ff73227278a3bb6eDE57Dc8c9",
       "status": "ok",
-      "value": 32.24264459,
-      "ageSeconds": 457,
+      "value": 32.04251278,
+      "ageSeconds": 707,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -867,8 +868,8 @@
       "name": "MAMO / USD",
       "address": "0xeF7541b388a77C1709a3d44BfBfC5c1ED3F0Ac94",
       "status": "ok",
-      "value": 0.00329646,
-      "ageSeconds": 408,
+      "value": 0.00342517,
+      "ageSeconds": 32,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -876,8 +877,8 @@
       "name": "MEW / USD",
       "address": "0x9FB8b5A4b3FE655564f0c76616ae79DE90Cc7382",
       "status": "ok",
-      "value": 0.000233543720936117,
-      "ageSeconds": 441,
+      "value": 0.000238541795770479,
+      "ageSeconds": 95,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -885,8 +886,8 @@
       "name": "MLN / USD",
       "address": "0x122b5334A8b55861dBc6729c294451471FbF318D",
       "status": "ok",
-      "value": 0.84711322,
-      "ageSeconds": 305,
+      "value": 0.85619919,
+      "ageSeconds": 467,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -894,8 +895,8 @@
       "name": "MOG / USD",
       "address": "0x4aeb6D15769EaD32D0c5Be2940F40c7CFf53801d",
       "status": "ok",
-      "value": 6.4016154e-8,
-      "ageSeconds": 438,
+      "value": 6.5044371771e-8,
+      "ageSeconds": 481,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -903,8 +904,8 @@
       "name": "MORPHO / USD",
       "address": "0xe95e258bb6615d47515Fc849f8542dA651f12bF6",
       "status": "ok",
-      "value": 1.2812705,
-      "ageSeconds": 439,
+      "value": 1.273138,
+      "ageSeconds": 631,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -913,7 +914,7 @@
       "address": "0xb87Eba1aF247453930B71B87e948049882B1A95e",
       "status": "ok",
       "value": 0.050569661466507945,
-      "ageSeconds": 42991,
+      "ageSeconds": 64945,
       "heartbeat": 86400,
       "marketHours": "Forex"
     },
@@ -922,7 +923,7 @@
       "address": "0x9e8Ee77c76d4fa41306056D1C3196AF5da1600bd",
       "status": "ok",
       "value": 0.050551,
-      "ageSeconds": 684,
+      "ageSeconds": 1027,
       "heartbeat": 3600,
       "marketHours": "Forex"
     },
@@ -931,7 +932,7 @@
       "address": "0xdfbb5Cbc88E382de007bfe6CE99C388176ED80aD",
       "status": "ok",
       "value": 0.00072792,
-      "ageSeconds": 2811,
+      "ageSeconds": 2673,
       "heartbeat": 3600,
       "marketHours": "Forex_NGN"
     },
@@ -939,8 +940,8 @@
       "name": "nvHOME NAV",
       "address": "0xfa2343eAbf72E25AA01d954C2234e063e1a349f7",
       "status": "ok",
-      "value": 1.0106525175041359,
-      "ageSeconds": 74013,
+      "value": 1.010845971698234,
+      "ageSeconds": 9548,
       "heartbeat": 86400,
       "marketHours": null
     },
@@ -949,7 +950,7 @@
       "address": "0x06bdFe07E71C476157FC025d3cCD4BBe08e83EF9",
       "status": "ok",
       "value": 0.537965,
-      "ageSeconds": 10090,
+      "ageSeconds": 32044,
       "heartbeat": 86400,
       "marketHours": "Forex"
     },
@@ -957,8 +958,8 @@
       "name": "OP / USD",
       "address": "0x3E3A6bD129A63564FE7abde85FA67c3950569060",
       "status": "ok",
-      "value": 0.05930574,
-      "ageSeconds": 164,
+      "value": 0.060785,
+      "ageSeconds": 626,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -967,7 +968,7 @@
       "address": "0xa718561C4592217b9fa301ADdD183FE4F347E096",
       "status": "ok",
       "value": 0.99973001,
-      "ageSeconds": 6613,
+      "ageSeconds": 28567,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -976,7 +977,7 @@
       "address": "0xd49c546D32D5472a7F7704EC183128512a1B2fcb",
       "status": "ok",
       "value": 3761.64459377,
-      "ageSeconds": 59469,
+      "ageSeconds": 81423,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -985,7 +986,7 @@
       "address": "0x18A3fcA54FaC5B05837205bA4b823fc56191F793",
       "status": "ok",
       "value": 132.703,
-      "ageSeconds": 876863,
+      "ageSeconds": 898817,
       "heartbeat": 3024000,
       "marketHours": null
     },
@@ -994,7 +995,7 @@
       "address": "0x2a18E2d46Cb067b69e0759dB39b16597fC42D962",
       "status": "ok",
       "value": 2.1,
-      "ageSeconds": 189184,
+      "ageSeconds": 211138,
       "heartbeat": 3024000,
       "marketHours": null
     },
@@ -1002,8 +1003,8 @@
       "name": "PEPE / USD",
       "address": "0xB48ac6409C0c3718b956089b0fFE295A10ACDdad",
       "status": "ok",
-      "value": 0.00000289,
-      "ageSeconds": 421,
+      "value": 0.00000298,
+      "ageSeconds": 253,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1012,7 +1013,7 @@
       "address": "0x0396000dc82bfAEe746A9Ac6dC69dAd3223Ca9c6",
       "status": "ok",
       "value": 0.01561012,
-      "ageSeconds": 49625,
+      "ageSeconds": 71579,
       "heartbeat": 86400,
       "marketHours": "Forex_PHP"
     },
@@ -1020,8 +1021,8 @@
       "name": "POL / USD",
       "address": "0x5E988c11a4f92155C30D9fb69Ed75597f712B113",
       "status": "ok",
-      "value": 0.05828119,
-      "ageSeconds": 465,
+      "value": 0.058255,
+      "ageSeconds": 655,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1030,7 +1031,7 @@
       "address": "0x69a1d14a4e58e97EDE8337DE61eEB2e4a55886E0",
       "status": "ok",
       "value": 1.0782164718179388,
-      "ageSeconds": 6612,
+      "ageSeconds": 28566,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1038,8 +1039,8 @@
       "name": "RDNT / USD",
       "address": "0xEf2E24ba6def99B5e0b71F6CDeaF294b02163094",
       "status": "ok",
-      "value": 0.00025963,
-      "ageSeconds": 141,
+      "value": 0.00026467,
+      "ageSeconds": 1263,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1048,7 +1049,7 @@
       "address": "0x65623109aA4561AD3cfF503542083548CeD7e085",
       "status": "ok",
       "value": 21735.424,
-      "ageSeconds": 876703,
+      "ageSeconds": 898657,
       "heartbeat": 3024000,
       "marketHours": null
     },
@@ -1057,7 +1058,7 @@
       "address": "0xe2b3688371130f333443428Cf03f27Ce0378F9dC",
       "status": "ok",
       "value": 5.8,
-      "ageSeconds": 876780,
+      "ageSeconds": 898734,
       "heartbeat": 3024000,
       "marketHours": null
     },
@@ -1066,7 +1067,7 @@
       "address": "0x0df397aFE00085C138a99eFB39C498e08eB95aD1",
       "status": "ok",
       "value": 24665.201,
-      "ageSeconds": 876755,
+      "ageSeconds": 898709,
       "heartbeat": 3024000,
       "marketHours": null
     },
@@ -1075,7 +1076,7 @@
       "address": "0xe0eda54fC1362C0d7d0ff855E4fCEA79916Fe094",
       "status": "ok",
       "value": 4.3,
-      "ageSeconds": 876808,
+      "ageSeconds": 898762,
       "heartbeat": 3024000,
       "marketHours": null
     },
@@ -1083,8 +1084,8 @@
       "name": "RETH / ETH",
       "address": "0xf397bF97280B488cA19ee3093E81C0a77F02e9a5",
       "status": "ok",
-      "value": 1.1287898113118937,
-      "ageSeconds": 101,
+      "value": 1.1385434914835293,
+      "ageSeconds": 6057,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1093,7 +1094,7 @@
       "address": "0x1E6A29666288a310326B37d823Fe4Ea3937424D2",
       "status": "ok",
       "value": 1.1770351075019163,
-      "ageSeconds": 38711,
+      "ageSeconds": 60665,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1102,7 +1103,7 @@
       "address": "0x900E653c6b25eCf1eF43525fcCC5263E654085cc",
       "status": "ok",
       "value": 0.9999486945593201,
-      "ageSeconds": 7873,
+      "ageSeconds": 29827,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1111,7 +1112,7 @@
       "address": "0xd7221b10FBBC1e1ba95Fd0B4D031C15f7F365296",
       "status": "ok",
       "value": 1.0807156523315888,
-      "ageSeconds": 24078,
+      "ageSeconds": 46032,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1120,7 +1121,7 @@
       "address": "0x99DAf760d2CFB770cc17e883dF45454FE421616b",
       "status": "ok",
       "value": 1.0858833331065718,
-      "ageSeconds": 7437,
+      "ageSeconds": 29391,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1128,8 +1129,8 @@
       "name": "rsETH / ETH Exchange Rate",
       "address": "0xAc0a5bB171350536207245afB0EB269b8195501B",
       "status": "ok",
-      "value": 1.0858101381366307,
-      "ageSeconds": 73365,
+      "value": 1.0858833331065718,
+      "ageSeconds": 8895,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1137,8 +1138,8 @@
       "name": "RSR / USD",
       "address": "0xAa98aE504658766Dfe11F31c5D95a0bdcABDe0b1",
       "status": "ok",
-      "value": 0.00094703,
-      "ageSeconds": 510,
+      "value": 0.00096922,
+      "ageSeconds": 5926,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1147,7 +1148,7 @@
       "address": "0x97b770B0200CCe161907a9cbe0C6B177679f8F7C",
       "status": "ok",
       "value": 1.0842380624898391,
-      "ageSeconds": 14018,
+      "ageSeconds": 35972,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1156,7 +1157,7 @@
       "address": "0xD8B5397eDE8B83553BdFCCAA496dd771c5336D37",
       "status": "ok",
       "value": 1,
-      "ageSeconds": 1096,
+      "ageSeconds": 23050,
       "heartbeat": 86400,
       "marketHours": null
     },
@@ -1165,7 +1166,7 @@
       "address": "0xAc5287ad4B1629a88964085FDD1F7d45f8032D33",
       "status": "ok",
       "value": 1.2218063552194214,
-      "ageSeconds": 5590,
+      "ageSeconds": 27544,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1174,7 +1175,7 @@
       "address": "0x1Eba1d6941088c8FCE2CbcaC80754C77871aD093",
       "status": "ok",
       "value": 1.176160851784277,
-      "ageSeconds": 7701,
+      "ageSeconds": 29655,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1183,7 +1184,7 @@
       "address": "0x81575495532fB311Efc5C993B612564274F0949b",
       "status": "ok",
       "value": 0.77185826,
-      "ageSeconds": 9343,
+      "ageSeconds": 31297,
       "heartbeat": 86400,
       "marketHours": "Forex"
     },
@@ -1191,8 +1192,8 @@
       "name": "SHIB / USD",
       "address": "0xC8D5D660bb585b68fa0263EeD7B4224a5FC99669",
       "status": "ok",
-      "value": 0.00000289,
-      "ageSeconds": 415,
+      "value": 0.00000296,
+      "ageSeconds": 98,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1200,8 +1201,8 @@
       "name": "SNX / USD",
       "address": "0xe3971Ed6F1A5903321479Ef3148B5950c0612075",
       "status": "ok",
-      "value": 0.10672,
-      "ageSeconds": 449,
+      "value": 0.10867515,
+      "ageSeconds": 133,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1209,8 +1210,8 @@
       "name": "SOL / USD",
       "address": "0xDa5Fd22F9382e57534fEdA4fF544878aa1cf401f",
       "status": "ok",
-      "value": 55.589019,
-      "ageSeconds": 463,
+      "value": 56.1189656,
+      "ageSeconds": 264,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1218,8 +1219,8 @@
       "name": "SOL / USD",
       "address": "0x5D424D5a664a9f3c820F422297077d49877F9C93",
       "status": "ok",
-      "value": 55.568429,
-      "ageSeconds": 447,
+      "value": 56.16455065,
+      "ageSeconds": 218,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1228,7 +1229,7 @@
       "address": "0x67283A47E470afbCcc4aC74ccC32401a81027691",
       "status": "ok",
       "value": 1,
-      "ageSeconds": 6793,
+      "ageSeconds": 28747,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1237,7 +1238,7 @@
       "address": "0xf586d0728a47229e747d824a939000Cf21dEF5A0",
       "status": "ok",
       "value": 0.99259022,
-      "ageSeconds": 7291,
+      "ageSeconds": 29245,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1245,8 +1246,8 @@
       "name": "SUI / USD",
       "address": "0x491a921c41d6a97C57426E0c0108a231cd6E5f60",
       "status": "ok",
-      "value": 0.54767,
-      "ageSeconds": 233,
+      "value": 0.55714248,
+      "ageSeconds": 35,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1255,7 +1256,7 @@
       "address": "0x39C6E14CdE46D4FFD9F04Ff159e7ce8eC20E10B4",
       "status": "ok",
       "value": 0.9988959811499081,
-      "ageSeconds": 7557,
+      "ageSeconds": 29511,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1263,8 +1264,8 @@
       "name": "SUSD.INFRA / USD.INFRA Exchange Rate",
       "address": "0x305E34a9B9D544d822E5BEF37A1d3427cB80cb35",
       "status": "ok",
-      "value": 1.0174029168266794,
-      "ageSeconds": 81921,
+      "value": 1.0176361833860357,
+      "ageSeconds": 17456,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1272,8 +1273,8 @@
       "name": "SUSDAI / USDAI Exchange Rate",
       "address": "0x1a42ec779Ed3e5249d9b83Ad6B51492953080Ad9",
       "status": "ok",
-      "value": 1.1303600171966643,
-      "ageSeconds": 78546,
+      "value": 1.1305744163948457,
+      "ageSeconds": 14082,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1282,7 +1283,7 @@
       "address": "0x79cf4a31B29D69191f0b6E97916eB93FEB81E533",
       "status": "ok",
       "value": 1.25988766,
-      "ageSeconds": 50488,
+      "ageSeconds": 72442,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1291,7 +1292,7 @@
       "address": "0xdEd37FC1400B8022968441356f771639ad1B23aA",
       "status": "ok",
       "value": 1.2618144073100568,
-      "ageSeconds": 8621,
+      "ageSeconds": 30575,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1300,7 +1301,7 @@
       "address": "0x906B24a339b848369B24Dc9Ed368b947fB9693bf",
       "status": "ok",
       "value": 1.1187215549489282,
-      "ageSeconds": 7294,
+      "ageSeconds": 29248,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1309,7 +1310,7 @@
       "address": "0xD89c7fFB39C44b17EAecd8717a75A36c19C07582",
       "status": "ok",
       "value": 1.2913655755328346,
-      "ageSeconds": 8761,
+      "ageSeconds": 30715,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1318,7 +1319,7 @@
       "address": "0xBD867487712ADeC5A59b9Ae475Ee942f652B4C91",
       "status": "ok",
       "value": 1,
-      "ageSeconds": 6783,
+      "ageSeconds": 28737,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1327,7 +1328,7 @@
       "address": "0x311D3A3faA1d5939c681E33C2CDAc041FF388EB2",
       "status": "ok",
       "value": 1.196583914004162,
-      "ageSeconds": 7095,
+      "ageSeconds": 29049,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1336,7 +1337,7 @@
       "address": "0x3F9CEfb94A6443Eb5CdbF94927da8192a8793617",
       "status": "ok",
       "value": 1.1006765100232023,
-      "ageSeconds": 6844,
+      "ageSeconds": 28798,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1344,8 +1345,8 @@
       "name": "TBTC / USD",
       "address": "0x6D75BFB5A5885f841b132198C9f0bE8c872057BF",
       "status": "ok",
-      "value": 43306.083784,
-      "ageSeconds": 217,
+      "value": 42908.81795044,
+      "ageSeconds": 79,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1353,8 +1354,8 @@
       "name": "Tenbin Aggregated Off-Chain Reserves",
       "address": "0x7b1C8C60c05913aF3Aa21BaE3B32A02Ab4f39Bd3",
       "status": "ok",
-      "value": 280674.46151186,
-      "ageSeconds": 69061,
+      "value": 280465.13606762,
+      "ageSeconds": 4608,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1363,7 +1364,7 @@
       "address": "0x8004571d9f54dE016fc3D448e7AEe2d70947727A",
       "status": "ok",
       "value": 1.0082822505349576,
-      "ageSeconds": 16760,
+      "ageSeconds": 38714,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1371,8 +1372,8 @@
       "name": "TETH Reserves",
       "address": "0x0b68ac37a1668DAaab1882543368E076C38C40e9",
       "status": "ok",
-      "value": 5145.075408900415,
-      "ageSeconds": 68435,
+      "value": 5145.073317019224,
+      "ageSeconds": 3878,
       "heartbeat": 86400,
       "marketHours": null
     },
@@ -1380,8 +1381,8 @@
       "name": "TRUMP / USD",
       "address": "0x7bAfa1Af54f17cC0775a1Cf813B9fF5dED2C51E5",
       "status": "ok",
-      "value": 0.72182942,
-      "ageSeconds": 170,
+      "value": 0.7423627,
+      "ageSeconds": 63,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1390,7 +1391,7 @@
       "address": "0x29413773e7CD4Dfd6Ad89a50887877b88a6C592C",
       "status": "ok",
       "value": 0.019625,
-      "ageSeconds": 36,
+      "ageSeconds": 378,
       "heartbeat": 3600,
       "marketHours": "Forex"
     },
@@ -1399,7 +1400,7 @@
       "address": "0xbb9786e37D54251477EbC1325b04ACdCA18C2254",
       "status": "ok",
       "value": 1,
-      "ageSeconds": 8916,
+      "ageSeconds": 30870,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1407,8 +1408,8 @@
       "name": "uniBTC / BTC Exchange Rate",
       "address": "0xbC7c5023eE571e4D9C4890C90a16be05c1EEf410",
       "status": "ok",
-      "value": 1.03,
-      "ageSeconds": 85493,
+      "value": 1.0300000000036726,
+      "ageSeconds": 21029,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1416,8 +1417,8 @@
       "name": "USD / ARS",
       "address": "0x9eb8a54d0590798880C665C7A6d51B95f4078Ad7",
       "status": "ok",
-      "value": 1765.9109,
-      "ageSeconds": 4849,
+      "value": 1772.8548,
+      "ageSeconds": 4531,
       "heartbeat": 86400,
       "marketHours": "Forex_ARS"
     },
@@ -1426,7 +1427,7 @@
       "address": "0xFCb2C36ac8A91cE9D3c94590ED239E1f683467fe",
       "status": "ok",
       "value": 0.99974357,
-      "ageSeconds": 6973,
+      "ageSeconds": 28927,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1434,8 +1435,8 @@
       "name": "USDC / USD",
       "address": "0x458138Fc0D67027E9A6778ef40a6ffC318c69061",
       "status": "ok",
-      "value": 0.99979526,
-      "ageSeconds": 73393,
+      "value": 0.99977345,
+      "ageSeconds": 8928,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1444,7 +1445,7 @@
       "address": "0x7e860098F58bBFC8648a4311b374B1D669a2bc6B",
       "status": "ok",
       "value": 0.99989397,
-      "ageSeconds": 14354,
+      "ageSeconds": 36308,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1452,8 +1453,8 @@
       "name": "USDC / USD",
       "address": "0xd0Dc8c910565D94D408729D16bE5467B5d7633Ad",
       "status": "ok",
-      "value": 0.9997487853769425,
-      "ageSeconds": 73364,
+      "value": 0.99979062,
+      "ageSeconds": 8894,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1461,8 +1462,8 @@
       "name": "USDe / USD",
       "address": "0x790181e93e9F4Eedb5b864860C12e4d2CffFe73B",
       "status": "ok",
-      "value": 0.99911381,
-      "ageSeconds": 2720,
+      "value": 0.99878095,
+      "ageSeconds": 3062,
       "heartbeat": 3600,
       "marketHours": "Crypto"
     },
@@ -1471,7 +1472,7 @@
       "address": "0x5218Ebeb96bD2bAFe21F9b143f5672552629ba79",
       "status": "ok",
       "value": 12167465.2078193,
-      "ageSeconds": 51161,
+      "ageSeconds": 73115,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1480,7 +1481,7 @@
       "address": "0x2330aaE3bca5F05169d5f4597964D44522F62930",
       "status": "ok",
       "value": 0.99981279,
-      "ageSeconds": 8573,
+      "ageSeconds": 30527,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1489,7 +1490,7 @@
       "address": "0xf19d560eB8d2ADf07BD6D13ed03e1D11215721F9",
       "status": "ok",
       "value": 0.99889348,
-      "ageSeconds": 14404,
+      "ageSeconds": 36358,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1497,8 +1498,8 @@
       "name": "USDT / USD",
       "address": "0xE6c6bf78308C46bad5Cae5D0ed44b36370b4B00d",
       "status": "ok",
-      "value": 0.99818,
-      "ageSeconds": 73324,
+      "value": 0.9985652493783786,
+      "ageSeconds": 8861,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1506,8 +1507,8 @@
       "name": "USDT / USD",
       "address": "0xE5fa3A4e4208858ADdf2CDb4e12651E89f1f1A70",
       "status": "ok",
-      "value": 0.99817,
-      "ageSeconds": 73365,
+      "value": 0.99855125,
+      "ageSeconds": 8895,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1515,8 +1516,8 @@
       "name": "VIRTUAL / USD",
       "address": "0xEaf310161c9eF7c813A14f8FEF6Fb271434019F7",
       "status": "ok",
-      "value": 0.25094672,
-      "ageSeconds": 65,
+      "value": 0.25572169,
+      "ageSeconds": 47,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1524,8 +1525,8 @@
       "name": "VVV / USD",
       "address": "0xaABc55Ca55D70B034e4daA2551A224239890282F",
       "status": "ok",
-      "value": 23.39089337320377,
-      "ageSeconds": 108,
+      "value": 23.45288142,
+      "ageSeconds": 30,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1534,7 +1535,7 @@
       "address": "0x99C098FA069B120dd81E56c0f2178093cc7a851f",
       "status": "ok",
       "value": 0.923628,
-      "ageSeconds": 673,
+      "ageSeconds": 1015,
       "heartbeat": 3600,
       "marketHours": "Crypto"
     },
@@ -1542,8 +1543,8 @@
       "name": "WBTC / USD",
       "address": "0xCCADC697c55bbB68dc5bCdf8d3CBe83CdD4E071E",
       "status": "ok",
-      "value": 43284.78055561,
-      "ageSeconds": 59,
+      "value": 43025.97559226,
+      "ageSeconds": 41,
       "heartbeat": 1200,
       "marketHours": "Crypto"
     },
@@ -1552,7 +1553,7 @@
       "address": "0x35e9D7001819Ea3B39Da906aE6b06A62cfe2c181",
       "status": "ok",
       "value": 1.1096890780664896,
-      "ageSeconds": 7918,
+      "ageSeconds": 29872,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1560,8 +1561,8 @@
       "name": "WEETH / EETH Exchange Rate",
       "address": "0xd71cdcAaea1Ce61146CD7257BE65412007a62819",
       "status": "ok",
-      "value": 1.109601207355967,
-      "ageSeconds": 73334,
+      "value": 1.1097321404517335,
+      "ageSeconds": 8863,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1570,7 +1571,7 @@
       "address": "0xFC1415403EbB0c693f9a7844b92aD2Ff24775C65",
       "status": "ok",
       "value": 1.106837302290607,
-      "ageSeconds": 52071,
+      "ageSeconds": 74025,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1578,8 +1579,8 @@
       "name": "WELL / USD",
       "address": "0xc15d9944dAefE2dB03e53bef8DDA25a56832C5fe",
       "status": "ok",
-      "value": 0.00096,
-      "ageSeconds": 59,
+      "value": 0.00098212,
+      "ageSeconds": 641,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1588,7 +1589,7 @@
       "address": "0xe96EB1EDa83d18cbac224233319FA5071464e1b9",
       "status": "ok",
       "value": 1.1752179346347214,
-      "ageSeconds": 7961,
+      "ageSeconds": 29915,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1597,7 +1598,7 @@
       "address": "0xe8dD07CCf5BC4922424140E44Eb970F5950725ef",
       "status": "ok",
       "value": 1.0858833331065718,
-      "ageSeconds": 7496,
+      "ageSeconds": 29450,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1605,8 +1606,8 @@
       "name": "WSTETH / ETH",
       "address": "0x43a5C292A453A3bF3606fa856197f09D7B74251a",
       "status": "ok",
-      "value": 1.2411572709918732,
-      "ageSeconds": 13737,
+      "value": 1.2473989600216102,
+      "ageSeconds": 8796,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1614,8 +1615,8 @@
       "name": "WSTETH / STETH Exchange Rate",
       "address": "0xfd14a390149e23F972AbC9B7E31d3B1fdf508B38",
       "status": "ok",
-      "value": 1.2509232048134502,
-      "ageSeconds": 73365,
+      "value": 1.2511021521312744,
+      "ageSeconds": 8894,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1624,7 +1625,7 @@
       "address": "0xB88BAc61a4Ca37C43a3725912B1f472c9A5bc061",
       "status": "ok",
       "value": 1.2511021521312744,
-      "ageSeconds": 16991,
+      "ageSeconds": 38945,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1633,7 +1634,7 @@
       "address": "0x0594c1a01375c1151c2ca78BE4870836EbFA9846",
       "status": "ok",
       "value": 1.1329661589183153,
-      "ageSeconds": 7190,
+      "ageSeconds": 29144,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1641,8 +1642,8 @@
       "name": "XAG / USD",
       "address": "0x7dBC779B2A6F9B9AaB83a2dED78A2F7E9e203f0c",
       "status": "ok",
-      "value": 46.2135,
-      "ageSeconds": 75693,
+      "value": 46.227999,
+      "ageSeconds": 11225,
       "heartbeat": 86400,
       "marketHours": "Precious_Metals"
     },
@@ -1650,8 +1651,8 @@
       "name": "XAU / USD",
       "address": "0x5213eBB69743b85644dbB6E25cdF994aFBb8cF31",
       "status": "ok",
-      "value": 3787.758,
-      "ageSeconds": 78063,
+      "value": 3794.59,
+      "ageSeconds": 13608,
       "heartbeat": 86400,
       "marketHours": "Precious_Metals"
     },
@@ -1659,8 +1660,8 @@
       "name": "XDC / USD",
       "address": "0x237A94A589DD38DF7e50CeFDa0b8916a54d01ecC",
       "status": "ok",
-      "value": 0.0233285,
-      "ageSeconds": 433,
+      "value": 0.02379314,
+      "ageSeconds": 1258,
       "heartbeat": 14400,
       "marketHours": "Crypto"
     },
@@ -1668,8 +1669,8 @@
       "name": "XGLD / XAUT Exchange Rate",
       "address": "0xDbc71D0ca5F37dB7A9a45E5c0C46FfFe5E7C24B5",
       "status": "ok",
-      "value": 1.014161,
-      "ageSeconds": 77229,
+      "value": 1.014242,
+      "ageSeconds": 12765,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1677,8 +1678,8 @@
       "name": "XRP / USD",
       "address": "0xF35059FB4471333F81E4F39fA40260FF53Dc340b",
       "status": "ok",
-      "value": 0.72907954,
-      "ageSeconds": 63,
+      "value": 0.73021138,
+      "ageSeconds": 225,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1686,8 +1687,8 @@
       "name": "XRP / USD",
       "address": "0x281F1D237Fa1382d96f7A4fd190500D182042e3b",
       "status": "ok",
-      "value": 0.72907,
-      "ageSeconds": 64,
+      "value": 0.7304,
+      "ageSeconds": 225,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1696,7 +1697,7 @@
       "address": "0x17738F7dacFc1De7d06f22cC52211EBf68744dBA",
       "status": "ok",
       "value": 1,
-      "ageSeconds": 7587,
+      "ageSeconds": 29541,
       "heartbeat": 86400,
       "marketHours": null
     },
@@ -1705,7 +1706,7 @@
       "address": "0x95Eba7bE2f755a298984bd714822994f1d4B6313",
       "status": "ok",
       "value": 1.01152226,
-      "ageSeconds": 7881,
+      "ageSeconds": 29835,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1714,7 +1715,7 @@
       "address": "0xaE95742Cf839529798Bcd1610c6E0AFEBA0cBC03",
       "status": "ok",
       "value": 0.9466462083256877,
-      "ageSeconds": 8565,
+      "ageSeconds": 30519,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1722,8 +1723,8 @@
       "name": "YFI / USD",
       "address": "0xD40e758b5eC80820B68DFC302fc5Ce1239083548",
       "status": "ok",
-      "value": 1277.31628394,
-      "ageSeconds": 461,
+      "value": 1300.35779203,
+      "ageSeconds": 23,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1732,7 +1733,7 @@
       "address": "0xb4482096e3cdE116C15fC0D700a73a58FEdeB8c0",
       "status": "ok",
       "value": 1.0828207526721598,
-      "ageSeconds": 71484,
+      "ageSeconds": 7015,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1740,8 +1741,8 @@
       "name": "ynETHx / ETH Exchange Rate",
       "address": "0x4e7dB2f9a28348AB48a968dd4217D565D1F15Ba4",
       "status": "ok",
-      "value": 1.1016197158185437,
-      "ageSeconds": 81270,
+      "value": 1.101619715864073,
+      "ageSeconds": 16799,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1750,7 +1751,7 @@
       "address": "0xc1a849217F3BaB97F1a46b990e369D6705B4be96",
       "status": "ok",
       "value": 0.998454,
-      "ageSeconds": 1459,
+      "ageSeconds": 1801,
       "heartbeat": 3600,
       "marketHours": "Crypto"
     },
@@ -1759,7 +1760,7 @@
       "address": "0x2ecc8A8B370fC6a217166b2782a35339bEBEe98B",
       "status": "ok",
       "value": 0.05739671,
-      "ageSeconds": 545,
+      "ageSeconds": 887,
       "heartbeat": 3600,
       "marketHours": "Forex"
     },
@@ -1767,8 +1768,8 @@
       "name": "ZEC / USD",
       "address": "0x69e5BC4988a9AF30Ec827C5609c0D41028446ec0",
       "status": "ok",
-      "value": 803.9212000000001,
-      "ageSeconds": 13,
+      "value": 838.6328,
+      "ageSeconds": 384,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     },
@@ -1776,8 +1777,8 @@
       "name": "ZRO / USD",
       "address": "0xdc31a4CCfCA039BeC6222e20BE7770E12581bfEB",
       "status": "ok",
-      "value": 0.6837948,
-      "ageSeconds": 439,
+      "value": 0.68239857,
+      "ageSeconds": 422,
       "heartbeat": 86400,
       "marketHours": "Crypto"
     }
