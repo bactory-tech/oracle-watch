@@ -10,9 +10,9 @@ when the price is not fresh. [GitHub](https://github.com/bactory-tech) · [X](ht
 ## Live report
 
 <!-- report:start -->
-**Last check:** 2026-12-29 08:10 UTC · block [76707232](https://basescan.org/block/76707232) · 196 feeds
+**Last check:** 2026-12-29 17:08 UTC · block [76868656](https://basescan.org/block/76868656) · 196 feeds
 
-**Base sequencer:** 🟢 up since 2026-06-26 (185d 15h)
+**Base sequencer:** 🟢 up since 2026-06-26 (186d 0h)
 
 | 🟢 ok | ⏸️ paused | 🟡 late | 🔴 stale | ⚠️ invalid | ⚠️ error |
 | ---: | ---: | ---: | ---: | ---: | ---: |
